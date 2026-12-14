@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "For the VISEM-Tracking-Plus annotations or the SAM refinement method, please cite the CBMI paper below. For the source videos and original annotations, also credit Thambawita et al. (2023), https://doi.org/10.1038/s41597-023-02173-4."
+title: "VISEM-Tracking-Plus"
+type: dataset
+authors:
+  - family-names: Bentsen
+    given-names: Pål Andreas Hoven
+  - family-names: Hicks
+    given-names: Steven
+  - family-names: Jul
+    given-names: Eric
+  - family-names: Halvorsen
+    given-names: Pål
+  - family-names: Thambawita
+    given-names: Vajira
+repository-code: "https://github.com/simulamet-host/visem-tracking-plus"
+url: "https://huggingface.co/datasets/sperm-net/VISEM-Tracking-Plus"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: Bentsen
+      given-names: Pål Andreas Hoven
+    - family-names: Hicks
+      given-names: Steven
+    - family-names: Jul
+      given-names: Eric
+    - family-names: Halvorsen
+      given-names: Pål
+    - family-names: Thambawita
+      given-names: Vajira
+  title: "SAM in the Pipeline: Transforming Axis-Aligned to Oriented Bounding Boxes for Superior Sperm Detection"
+  collection-title: "2024 International Conference on Content-Based Multimedia Indexing (CBMI)"
+  year: 2024
+  start: 1
+  end: 7
+  doi: "10.1109/CBMI62980.2024.10859223"
